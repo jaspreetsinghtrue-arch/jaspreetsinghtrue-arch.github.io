@@ -1,0 +1,2 @@
+# Replace pub-0000000000000000 with your real AdMob Publisher ID before Play Store release:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
